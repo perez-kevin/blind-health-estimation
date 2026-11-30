@@ -6,7 +6,7 @@ authors:
   - family-names: Perez
     given-names: Kevin
     affiliation: "Institute of Oncology Research, Bellinzona; Università della Svizzera italiana, Lugano, Switzerland"
-doi: "10.5281/zenodo.24696173"
+doi: "10.5281/zenodo.24696656"
 repository-code: "https://github.com/perez-kevin/blind-health-estimation"
 url: "https://perez-kevin.github.io/blind-health-estimation/paper/manuscript.pdf"
 license: [MIT, CC-BY-4.0]
@@ -20,7 +20,7 @@ preferred-citation:
     - family-names: Perez
       given-names: Kevin
   year: 2026
-  doi: "10.5281/zenodo.24696173"
+  doi: "10.5281/zenodo.24696656"
   publisher:
     name: Zenodo
   month: 11
