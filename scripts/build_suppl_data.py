@@ -48,4 +48,7 @@ for r in csv.DictReader(open("figures/question_difficulty.csv")):
                 float(r["share_runs_truth_in_90"]), f(r["median_pred_over_truth"]), int(r["n_runs"]), r["text"]])
 for s in wb:
     for c in s[1]: c.font = Font(bold=True)
+rd.insert_rows(1, 3)  # title and date above the sheet guide
+rd["A1"] = "Supplementary Data 1. Language models as blind estimators of real-world health data"
+rd["A1"].font = Font(bold=True); rd["A2"] = "30 November 2026"
 wb.save("Supplementary_Data_1.xlsx"); print("rows:", ws.max_row - 1, ws2.max_row - 1)
